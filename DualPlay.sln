@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.Core", "src\DualPlay.Core\DualPlay.Core.csproj", "{E58D1389-3BA0-4C37-804F-3AD26819552B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.InputRouter", "src\DualPlay.InputRouter\DualPlay.InputRouter.csproj", "{D598FFAB-3D62-47D5-BD58-1576652A9706}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.Service", "src\DualPlay.Service\DualPlay.Service.csproj", "{DBD36E30-B5D2-40F5-A9AA-8F53AA946746}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.UI", "src\DualPlay.UI\DualPlay.UI.csproj", "{FA9AD316-C1D8-4969-A973-A0C202FBB42D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.Setup", "src\DualPlay.Setup\DualPlay.Setup.csproj", "{7D4000B1-F768-42B8-B23D-46C837F020B5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9F765627-CDE0-4B26-AF66-C7563DCEB433}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DualPlay.Tests", "tests\DualPlay.Tests\DualPlay.Tests.csproj", "{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E58D1389-3BA0-4C37-804F-3AD26819552B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E58D1389-3BA0-4C37-804F-3AD26819552B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E58D1389-3BA0-4C37-804F-3AD26819552B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E58D1389-3BA0-4C37-804F-3AD26819552B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D598FFAB-3D62-47D5-BD58-1576652A9706}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D598FFAB-3D62-47D5-BD58-1576652A9706}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D598FFAB-3D62-47D5-BD58-1576652A9706}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D598FFAB-3D62-47D5-BD58-1576652A9706}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBD36E30-B5D2-40F5-A9AA-8F53AA946746}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBD36E30-B5D2-40F5-A9AA-8F53AA946746}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBD36E30-B5D2-40F5-A9AA-8F53AA946746}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBD36E30-B5D2-40F5-A9AA-8F53AA946746}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA9AD316-C1D8-4969-A973-A0C202FBB42D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA9AD316-C1D8-4969-A973-A0C202FBB42D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA9AD316-C1D8-4969-A973-A0C202FBB42D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA9AD316-C1D8-4969-A973-A0C202FBB42D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D4000B1-F768-42B8-B23D-46C837F020B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D4000B1-F768-42B8-B23D-46C837F020B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D4000B1-F768-42B8-B23D-46C837F020B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D4000B1-F768-42B8-B23D-46C837F020B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E58D1389-3BA0-4C37-804F-3AD26819552B} = {E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}
+		{D598FFAB-3D62-47D5-BD58-1576652A9706} = {E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}
+		{DBD36E30-B5D2-40F5-A9AA-8F53AA946746} = {E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}
+		{FA9AD316-C1D8-4969-A973-A0C202FBB42D} = {E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}
+		{7D4000B1-F768-42B8-B23D-46C837F020B5} = {E3CE9FE3-E5F7-48EE-BF1C-0B9E84803EE5}
+		{078B77E8-ADFC-4C3A-B7D9-DF3007EECE34} = {9F765627-CDE0-4B26-AF66-C7563DCEB433}
+	EndGlobalSection
+EndGlobal

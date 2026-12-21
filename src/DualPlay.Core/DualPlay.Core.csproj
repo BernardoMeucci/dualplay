@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DualPlay.Core</AssemblyName>
+    <RootNamespace>DualPlay.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

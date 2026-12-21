@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>DualPlay.Setup</AssemblyName>
+    <RootNamespace>DualPlay.Setup</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DualPlay.Core\DualPlay.Core.csproj" />
+  </ItemGroup>
+</Project>
